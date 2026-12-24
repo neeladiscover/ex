@@ -1,0 +1,2 @@
+This is a sample merge issue practice
+this is second line added through dev1
